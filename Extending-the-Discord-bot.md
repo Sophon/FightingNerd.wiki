@@ -1,3 +1,4 @@
+## Architecture Diagram
 ```Mermaid
 graph TB
     discordBot[Discord Bot]
