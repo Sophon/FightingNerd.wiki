@@ -1,5 +1,5 @@
 ## Architecture Diagram
-```Mermaid
+```mermaid
 graph TB
     discordBot[Discord Bot]
     
@@ -38,3 +38,15 @@ graph TB
     style apiWavu fill:#8B5CF6,stroke:#7C3AED,color:#fff
     style apiYour fill:#6B7280,stroke:#4B5563,color:#fff,stroke-dasharray: 5 5
 ```
+
+How to create a new feature:
+1. create a new module in `feat/`
+   1. create the `client`
+   2. `model`, `data`, `usecase`, `error` - whatever you need
+   3. DI - create a `Koin` module
+2. connect the module to the `bot`
+   1. DI - add your `newModule` to `modules()` inside `dcBotModule.kt`
+   2. usecase - create necessary usecases to communicate your `client`
+   3. command - add your command(s) to `Command` in `serviceRegistry/`
+   4. `RegisteredService` - create a wrapper `NewService: RegisteredService` in `serviceRegistry/`
+   5. Discord bot - add your `NewService` to the bot in `services: List<RegisteredService>`
