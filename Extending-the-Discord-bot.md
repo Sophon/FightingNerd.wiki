@@ -47,7 +47,7 @@ How to create a new feature:
 2. register your `client`
    1. create a wrapper class `NewService: RegisteredService` in `serviceRegistry/`
    2. register your command(s) to `Command` in `serviceRegistry/`
+   3. create necessary usecases to communicate your `client`
 3. connect the module to the `bot`
    1. DI - add your `newModule` to `modules()` inside `dcBotModule.kt`
-   2. usecase - create necessary usecases to communicate your `client`
    3. add your `NewService` to the bot in `services: List<RegisteredService>`
