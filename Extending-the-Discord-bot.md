@@ -44,9 +44,10 @@ How to create a new feature:
    1. create the `client`
    2. `model`, `data`, `usecase`, `error` - whatever you need
    3. DI - create a `Koin` module
-2. connect the module to the `bot`
+2. register your `client`
+   1. create a wrapper class `NewService: RegisteredService` in `serviceRegistry/`
+   2. register your command(s) to `Command` in `serviceRegistry/`
+3. connect the module to the `bot`
    1. DI - add your `newModule` to `modules()` inside `dcBotModule.kt`
    2. usecase - create necessary usecases to communicate your `client`
-   3. command - add your command(s) to `Command` in `serviceRegistry/`
-   4. `RegisteredService` - create a wrapper `NewService: RegisteredService` in `serviceRegistry/`
-   5. Discord bot - add your `NewService` to the bot in `services: List<RegisteredService>`
+   3. add your `NewService` to the bot in `services: List<RegisteredService>`
