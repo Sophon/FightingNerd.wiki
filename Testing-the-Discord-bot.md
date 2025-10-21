@@ -6,4 +6,5 @@
 
 4. Invite your bot to a server
 
+___
 <sup>1</sup> unless you change the code, the format must be exactly `discordBotApiKey=YOUR_API_KEY`
