@@ -13,7 +13,7 @@ graph LR
         iOS[iOS]
     end
     
-    subgraph Sources
+    subgraph Features
         glossaryInfil[Glossary Infil]
         wikiWavu[Wiki Wavu]
         yourWiki[Your Wiki]
@@ -55,7 +55,7 @@ graph TB
         yourService[feat/YourService]
     end
     
-    subgraph "Sources"
+    subgraph "Features"
         apiGlossary[Glossary API]
         apiWavu[Wavu API]
         apiYour[Your API]
