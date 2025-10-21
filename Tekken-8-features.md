@@ -1,10 +1,10 @@
-All commands can be used with plain text or via `slash` command.
+### Supported commands
+- `fd`
+- `heat`
+- `pc`
+- `homing`
 
-Supported commands:
-- fd
-- heat
-- pc
-- homing
+All commands can be used with plain text or via `slash` command.
 
 <img width="388" height="544" alt="CleanShot 2025-10-22 at 00 01 18" src="https://github.com/user-attachments/assets/3f166ffb-43c5-4e38-8297-65a573733a1c" />
 
