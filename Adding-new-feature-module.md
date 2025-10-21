@@ -46,9 +46,12 @@ graph TB
    2. in `build.gradle.kts` I **recommend** adding the `core` module dependency - `implementation(project(":core"))`
    3. create a `Koin` module and add your classes
 2. `relevantClient`
-   1. `relevantClientModule` - add your feature's `Koin` modules to the `modules()`
+   1. `relevantClientModule.kt` - add your feature's `Koin` modules to the `modules()`
    2. `/usecase/` - add usecases that call your feature functionalities
    3. `/featureRegistry` - register the module
-      1. `/Command` - add your commands
+      1. `/Command` - add your commands<sup>1</sup>
       2. create a new class that implements the `RegisteredFeature` wrapper interface
    4. add your wrapper class to `features: List<RegisteredFeature>`
+
+___
+<sup>1</sup> This architecture is for the Discord bot. Other end clients might have different architecture
