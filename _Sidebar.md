@@ -1,3 +1,4 @@
 [Home](Home)
 * Adding new features
- * [New commands](Adding-new-commands)
+    * [New commands](Adding-new-commands)
+* something
