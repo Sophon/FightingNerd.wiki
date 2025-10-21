@@ -1,4 +1,4 @@
-1. Create your Discord bot
+1. [Create your Discord bot](https://discord.com/developers/applications)
 2. Copy the bot's API key
 3. In your IDE, set the `env` variable:
 
