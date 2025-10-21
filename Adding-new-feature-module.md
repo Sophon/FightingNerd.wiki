@@ -1,9 +1,12 @@
 ```mermaid
+---
+title: Client-feature architecture
+---
 graph TB
     discordBot[Discord Bot]
     
     subgraph "Wrapper interface"
-        registeredService[RegisteredService<br/>+ commands<br/>+ serviceInfo]
+        registeredFeature[RegisteredFeature<br/>+ commands<br/>+ serviceInfo]
     end
     
     subgraph "Features"
@@ -18,18 +21,18 @@ graph TB
         apiYour[Your API]
     end
     
-    discordBot <-->|n:n| registeredService
+    discordBot <-->|n:n| registeredFeature
     
-    glossaryInfil -.->|implements| registeredService
-    wikiWavu -.->|implements| registeredService
-    yourService -.->|implements| registeredService
+    glossaryInfil -.->|implements| registeredFeature
+    wikiWavu -.->|implements| registeredFeature
+    yourService -.->|implements| registeredFeature
     
     glossaryInfil -->|pulls data| apiGlossary
     wikiWavu -->|pulls data| apiWavu
     yourService -->|pulls data| apiYour
     
     style discordBot fill:#3B82F6,stroke:#2563EB,color:#fff
-    style registeredService fill:#F59E0B,stroke:#D97706,color:#fff
+    style registeredFeature fill:#F59E0B,stroke:#D97706,color:#fff
     style glossaryInfil fill:#10B981,stroke:#059669,color:#fff
     style wikiWavu fill:#10B981,stroke:#059669,color:#fff
     style yourService fill:#6B7280,stroke:#4B5563,color:#fff,stroke-dasharray: 5 5
