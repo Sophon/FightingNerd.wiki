@@ -1,6 +1,6 @@
 # List of feature modules:
 - `botDiscord` - a Discord bot
-- `glossaryInfil` - a FGC glossary
+- `glossaryInfil` - an FGC glossary
 - `wikiWavu` - a Wiki for Tekken 8 and older 
 
 ## Planned:
