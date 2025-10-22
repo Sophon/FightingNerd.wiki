@@ -1,18 +1,18 @@
 ### General
 - Kotlin
-- 💉 dependency injection: Koin
-- 🚦 asynchronous: Coroutines
-- 🖼️ images: Coil
-- 🛜 networking: Ktor
-- 📝 logging: Napier
+- 💉 dependency injection: **Koin**
+- 🚦 asynchronous: **Coroutines**
+- 🖼️ images: **Coil**
+- 🛜 networking: **Ktor**
+- 📝 logging: **Napier**
 
 ### Discord bot
-- Kord
+- **Kord**
 
 ### Apps
-- 👀 UI: Compose Multiplatform
-- 🌏 navigation: Compose navigation
-- 💾 database: Room
+- 👀 UI: **Compose Multiplatform**
+- 🌏 navigation: **Compose navigation**
+- 💾 database: **Room**
 
 ### Testing
 - JUnit
