@@ -12,3 +12,4 @@
 - every commit must follow this format: `type` (`topic`): `commit message`
    - same `type`s as above
    - `topic` is a region that the code manipulates; ie `bot`, `wavu`, `core` etc
+   - use the present tense and use English
