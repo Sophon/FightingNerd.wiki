@@ -9,14 +9,14 @@ graph TB
         UseCase -->|depends on| Interface
     end
 
-    subgraph botModule["botModule"]
+    subgraph botModule["Discord bot"]
         InMemory["InMemoryMoveListDB"]
         BotDI["Koin DI module<br/>bind InMemoryDB → Interface"]
         InMemory -.->|implements| Interface
         BotDI -->|provides| InMemory
     end
 
-    subgraph composeApp["composeApp Module (Future)"]
+    subgraph composeApp["composeApp"]
         Room["RoomMoveListDB"]
         AppDI["Koin DI module<br/>bind RoomDB → Interface"]
         Room -.->|implements| Interface
