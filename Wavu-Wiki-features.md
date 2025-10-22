@@ -6,6 +6,9 @@
 
 All commands can be used with plain text or via `slash` command.
 
+___
+### Screenshots
+
 <img width="388" height="544" alt="CleanShot 2025-10-22 at 00 01 18" src="https://github.com/user-attachments/assets/3f166ffb-43c5-4e38-8297-65a573733a1c" />
 
 <img width="316" height="255" alt="CleanShot 2025-10-22 at 00 02 20" src="https://github.com/user-attachments/assets/2123c208-c4e5-4117-a88e-cef13fc747c3" />
