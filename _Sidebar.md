@@ -4,7 +4,7 @@
    * [TODO: Hosting the Discord bot](Hosting-the-Discord-bot)
 * [Code base architecture](Code-base-architecture)
    * [How to add new commands](How-to-add-new-commands)
-   * [New feature module](Adding-new-feature-module)
+   * [How to add new feature modules](How-to-add-new-feature-modules)
 * [Features](Features)
    * [Fighting game glossary](Fighting-game-glossary)
    * [Tekken 8: Wavu Wiki](Wavu-Wiki-features)
