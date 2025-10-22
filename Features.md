@@ -15,3 +15,10 @@
 - SuperCombo - a Wiki for Street Fighter 6 and older
 - Dustloop - a Wiki for Guilty Gear Strive and older
 - Wank Wavu - a global leaderboard of Tekken 8 players
+
+## Planned end clients:
+- mobile
+   - Android
+   - iOS
+   - desktop
+- Twitch bot
