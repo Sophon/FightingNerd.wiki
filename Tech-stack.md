@@ -1,5 +1,5 @@
 ### General
-- Kotlin
+- **Kotlin**
 - 💉 dependency injection: **Koin**
 - 🚦 asynchronous: **Coroutines**
 - 🖼️ images: **Coil**
