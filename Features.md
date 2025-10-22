@@ -7,6 +7,9 @@
 - `botDiscord`
    - `feedback` command
    - embed buttons
+   - customizable `config.json`
+      - `scheduledUpdateInterval` - currently hard-coded to 1 hour
+      - `featureModules` - select which feature modules the bot will use
 
 ## Planned feature modules:
 - SuperCombo - a Wiki for Street Fighter 6 and older
