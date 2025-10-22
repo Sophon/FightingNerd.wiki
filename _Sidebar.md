@@ -1,5 +1,5 @@
 [Home](Home)
-* Running clients
+* [End clients](End-clients)
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [TODO: Hosting the Discord bot](Hosting-the-Discord-bot)
 * [Adding new features](Adding-new-features)
