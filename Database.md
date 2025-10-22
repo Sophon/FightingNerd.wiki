@@ -41,6 +41,8 @@ There are differences between the end clients:
 
 Because of that split, each end client provides its own `MoveListDB` implementation.
 
+I highly encourage you to use this approach when creating a Wiki-based feature module.
+
 ___
 
 <sup>1</sup> A simple in-memory implementation: [LINK](https://github.com/Sophon/Cornerman/blob/dev/feat/botDiscord/src/main/kotlin/data/InMemoryMoveListDB.kt)
