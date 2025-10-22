@@ -1,8 +1,8 @@
 ### Supported commands
-- `fd`
-- `heat`
-- `pc`
-- `homing`
+- `fd` - frame data; implicit for text command
+- `heat`- list of Heat Engagers
+- `pc` - list of Power Crush moves
+- `homing` - list of homing moves
 
 All commands can be used with plain text or via `slash` command.
 
