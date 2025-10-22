@@ -3,7 +3,7 @@
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [TODO: Hosting the Discord bot](Hosting-the-Discord-bot)
 * [Code base architecture](Code-base-architecture)
-   * [New commands](Adding-new-commands)
+   * [How to add new commands](How-to-add-new-commands)
    * [New feature module](Adding-new-feature-module)
 * [Features](Features)
    * [Fighting game glossary](Fighting-game-glossary)
