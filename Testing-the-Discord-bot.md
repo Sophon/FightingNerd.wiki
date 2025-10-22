@@ -7,6 +7,6 @@
 4. Invite your bot to a server
 
 ___
-<sup>1</sup> unless you change the code, the format must be exactly `discordBotApiKey=YOUR_API_KEY`
+<sup>1</sup> unless you change the code, the variable must be exactly `discordBotApiKey`
 
 <sup>2</sup> API key retrieval location: [LINK](https://github.com/Sophon/Cornerman/blob/939368cd540aca1a3b7b131a49ccd4f702d3db86/feat/botDiscord/src/main/kotlin/main.kt#L23)
