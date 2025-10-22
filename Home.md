@@ -1,7 +1,7 @@
 # Look at the sidebar to the right 👉👉👉
 
 # How to contribute
-### 1. Check out the architecture and follow it
+### 1. Check out the [architecture](https://github.com/Sophon/Cornerman/wiki/Adding-new-features) and follow it
 ### 2. Keep commit conventions
 - every branch must follow this format: `type`/`username`/`task`
    - `type` must be one of the following:
