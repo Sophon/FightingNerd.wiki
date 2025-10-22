@@ -36,7 +36,11 @@ graph TB
 ```
 
 There are differences between the end clients:
-- Discord bot - uses in-memory database (`Map<String,Move>`)
+- Discord bot - uses in-memory database (`Map<String,Move>`) <sup>1</sup>
 - mobile apps - use SQL database (`Room`)
 
 Because of that split, each end client provides its own `MoveListDB` implementation.
+
+___
+
+<sup>1</sup> A simple in-memory implementation: [LINK](https://github.com/Sophon/Cornerman/blob/dev/feat/botDiscord/src/main/kotlin/data/InMemoryMoveListDB.kt)
