@@ -1,8 +1,7 @@
 ### Supported commands:
-- `gl`
+- `gl` - searches for the term in the glossary
 
 All commands can be used with plain text or via `slash` command.
-
 
 ___
 ### Screenshots
