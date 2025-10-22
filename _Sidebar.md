@@ -8,3 +8,4 @@
 * Features
    * [Fighting game glossary](Fighting-game-glossary)
    * [Tekken 8 features](Tekken-8-features)
+* [Tech stack](Tech-stack)
