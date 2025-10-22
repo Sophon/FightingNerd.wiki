@@ -36,7 +36,7 @@ graph TB
 ```
 
 There are differences between the end clients:
-- Discord bot - uses in-memory database (`Map<String,Move>`) <sup>1</sup>
+- Discord bot - uses in-memory database (something like `Map<String,Move>`) <sup>1</sup>
 - mobile apps - use SQL database (`Room`)
 
 Because of that split, each end client provides its own `MoveListDB` implementation.
