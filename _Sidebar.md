@@ -2,7 +2,7 @@
 * [End clients](End-clients)
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [TODO: Hosting the Discord bot](Hosting-the-Discord-bot)
-* [Adding new features](Adding-new-features)
+* [Code base architecture](Code-base-architecture)
    * [New commands](Adding-new-commands)
    * [New feature module](Adding-new-feature-module)
 * [Features](Features)
