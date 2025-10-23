@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Code-base architecture
+title: Project architecture
 ---
 graph LR
     subgraph Bots
