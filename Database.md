@@ -3,7 +3,7 @@
 title: MoveListDB Architecture
 ---
 graph TB
-    subgraph wikiWavu["wikiWavu Module"]
+    subgraph wikiWavu["wikiWavu feature module"]
         Interface["MoveListDB Interface"]
         UseCase["CacheMoveListUseCase"]
         UseCase -->|depends on| Interface
