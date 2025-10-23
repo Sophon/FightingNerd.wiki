@@ -50,6 +50,6 @@ I highly encourage you to use this approach when creating a Wiki-based feature m
 
 ___
 
-<sup>1</sup> A simple in-memory implementation: [LINK](https://github.com/Sophon/Cornerman/blob/dev/feat/botDiscord/src/main/kotlin/data/InMemoryMoveListDB.kt)
+<sup>1</sup> A simple in-memory implementation: [LINK](https://github.com/Sophon/Cornerman/blob/dev/feat/botDiscord/src/jvmMain/kotlin/com/example/botdiscord/data/InMemoryMoveListDB.kt)
 
 <sup>2</sup> One hour seems to be about right to get fresh community updates, especially when a new character releases
