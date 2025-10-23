@@ -45,10 +45,10 @@ graph TB
    1. create the new module and its corresponding functionalities
    2. in `build.gradle.kts` I **recommend** adding the `core` module dependency - `implementation(project(":core"))`
    3. create a `Koin` module and add your classes
-2. `relevantClient`
+2. `relevantClient/`
    1. `relevantClientModule.kt` - add your feature's `Koin` modules to the `modules()`
    2. `/usecase/` - add usecases that call your feature functionalities
-   3. `/featureRegistry` - register the module
+   3. `/featureRegistry/` - register the module
       1. `/CommandRegistry.kt` - add your commands<sup>1</sup>
       2. create a new class that implements the `RegisteredFeature` wrapper interface
    4. add your wrapper class to `features: List<RegisteredFeature>`
