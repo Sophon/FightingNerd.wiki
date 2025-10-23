@@ -5,7 +5,7 @@
 <img width="969" height="714" alt="CleanShot 2025-10-22 at 00 27 23" src="https://github.com/user-attachments/assets/5f6697f9-8205-4e8a-acf7-21c582df9553" />
 
 
-4. Invite your bot to a server
+4. Invite your bot to a Discord server
 
 ___
 <sup>1</sup> unless you change the code, the variable must be exactly `discordBotApiKey`
