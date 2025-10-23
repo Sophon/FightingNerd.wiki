@@ -49,7 +49,7 @@ graph TB
    1. `relevantClientModule.kt` - add your feature's `Koin` modules to the `modules()`
    2. `/usecase/` - add usecases that call your feature functionalities
    3. `/featureRegistry` - register the module
-      1. `/Command` - add your commands<sup>1</sup>
+      1. `/CommandRegistry.kt` - add your commands<sup>1</sup>
       2. create a new class that implements the `RegisteredFeature` wrapper interface
    4. add your wrapper class to `features: List<RegisteredFeature>`
 
