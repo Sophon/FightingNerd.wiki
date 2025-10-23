@@ -39,7 +39,7 @@ There are differences between the end clients:
 - Discord bot - uses in-memory database (something like `Map<String,Move>`) <sup>1</sup>
 - mobile apps - use SQL database (`Room`)
 
-Because of that split, each end client provides its own `MoveListDB` implementation.
+Because of that split, each end client provides its own `MoveListDB` implementation. Koin then binds the implementation to the interface.
 
 I highly encourage you to use this approach when creating a Wiki-based feature module.
 
