@@ -1,8 +1,8 @@
 # List of end clients
-- `botDiscord`
+- Discord bot - `feat/botDiscord`
 
 ## Planned
-- Android
-- iOS
-- desktop
+- Android - `composeApp`
+- iOS - `composeApp`
+- desktop - `composeApp`
 - Twitch bot
