@@ -41,8 +41,15 @@ There are differences between the end clients:
 
 Because of that split, each end client provides its own `MoveListDB` implementation. Koin then binds the implementation to the interface.
 
-I highly encourage you to use this approach when creating a Wiki-based feature module.
+I highly encourage you to use this approach when creating a Wiki-based feature module for these reasons:
+- we do not want to make an API call for every query
+- bots **do not need** persistent data that survives process death
+   - the bot runs continuously and if the bot crashes, we have bigger issues to worry about
+   - we download fresh data every hour <sup>2</sup> to stay in sync anyway
+- mobile clients **need** persistent data because their whole point is offline data access
 
 ___
 
 <sup>1</sup> A simple in-memory implementation: [LINK](https://github.com/Sophon/Cornerman/blob/dev/feat/botDiscord/src/main/kotlin/data/InMemoryMoveListDB.kt)
+
+<sup>2</sup> One hour seems to be about right to get fresh community updates, especially when a new character releases
