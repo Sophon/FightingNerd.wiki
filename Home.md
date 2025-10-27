@@ -16,5 +16,5 @@
       - `base` - code-base-wide changes
       - `core` - core module
       - feature: `infil`, `wavu` etc
-      - client: `bot`, `and`, `compose` etc
+      - sub-feature: `embed` etc
    - present tense and in English
