@@ -12,5 +12,9 @@
       - `test` - tests
 - every commit message follows this format: `type` (`topic`): `commit message`
    - same `type`s as above
-   - `topic` is a region that the code manipulates: `bot`, `wavu`, `core` etc
+   - `topic` is a region that the code manipulates: 
+      - `base` - code-base-wide changes
+      - `core` - core module
+      - feature: `infil`, `wavu` etc
+      - client: `bot`, `and`, `compose` etc
    - present tense and in English
