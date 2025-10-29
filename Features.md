@@ -17,7 +17,7 @@
 - Wank Wavu - a global leaderboard of Tekken 8 players
 
 ## Planned end clients:
-- mobile
+- [mobile](https://github.com/Sophon/Cornerman/wiki/Mobile-client-features)
    - Android
    - iOS
    - desktop
