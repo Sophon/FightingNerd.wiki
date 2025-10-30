@@ -7,7 +7,6 @@
    * [How to add new feature modules](How-to-add-new-feature-modules)
    * [Database](Database)
 * [Features](Features)
-   
 * [Clients](Clients)
    * [Mobile clients](Mobile-client-features)
    * [Discord bot](Discord-bot)
