@@ -47,6 +47,8 @@ I highly encourage you to use this approach when creating a Wiki-based feature m
    - the bot runs continuously and if the bot crashes, we have bigger issues to worry about
    - we download fresh data every hour <sup>2</sup> to stay in sync anyway
 - mobile clients **need** persistent data because their whole point is offline data access
+   - allows for longer-period data downloads (6 hours by default)
+   - also allows manual data refresh
 
 ___
 
