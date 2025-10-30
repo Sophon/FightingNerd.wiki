@@ -7,9 +7,10 @@
    * [How to add new feature modules](How-to-add-new-feature-modules)
    * [Database](Database)
 * [Features](Features)
-   * [Fighting game glossary](Fighting-game-glossary)
-   * [Tekken 8: Wavu Wiki](Wavu-Wiki-features)
+   
 * [Clients](Clients)
    * [Mobile clients](Mobile-client-features)
    * [Discord bot](Discord-bot)
+      * [Fighting game glossary](Fighting-game-glossary)
+      * [Tekken 8: Wavu Wiki](Wavu-Wiki-features)
 * [Tech stack](Tech-stack)
