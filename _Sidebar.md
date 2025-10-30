@@ -10,6 +10,6 @@
    * [Fighting game glossary](Fighting-game-glossary)
    * [Tekken 8: Wavu Wiki](Wavu-Wiki-features)
 * [Clients](Clients)
-   * [Mobile client features](Mobile-client-features)
+   * [Mobile clients](Mobile-client-features)
       * [Movelist](Movelist)
 * [Tech stack](Tech-stack)
