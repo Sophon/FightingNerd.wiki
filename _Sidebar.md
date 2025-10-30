@@ -11,5 +11,5 @@
    * [Tekken 8: Wavu Wiki](Wavu-Wiki-features)
 * [Clients](Clients)
    * [Mobile clients](Mobile-client-features)
-      * [Movelist](Movelist)
+   * [Discord bot](Discord-bot)
 * [Tech stack](Tech-stack)
