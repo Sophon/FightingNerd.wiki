@@ -41,22 +41,34 @@ graph TB
     style apiYour fill:#6B7280,stroke:#4B5563,color:#fff,stroke-dasharray: 5 5
 ```
 
-1. `feature/yourNewFeature`
+### Feature module (`feat/`)
+   1. create `feature/yourNewFeature`
    1. create the new module and its corresponding functionalities
    2. in `build.gradle.kts` I **recommend** adding the `core` module dependency - `implementation(project(":core"))`
    3. create a `Koin` module and add your classes
-2. `bot/discord`
+
+### **Bot**
+1. `bot/discord`
    1. connect your feature module to the bot's gradle via `build.gradle.kts`
    2. connect your feature module's Koin module to the bot's Koin module via `dcBotModule.kt`
       - if your feature uses any DI databases, you will need to add and use qualifiers
-3. `bot/discord/featureRegistry`
+2. `/featureRegistry`
    1. add your command via `CommandRegistry.kt`
    2. create `/yourNewFeature/` directory
    3. create needed usecases
    4. register your usecases via `featureRegistryModule.kt`
    5. create `YourNewFeatureDiscordFeature` and implement `DiscordRegisteredFeature` interface
-4. `/res/config.json`
+3. `/res/config.json`
    1. register your feature 
       - your name **must** match `FeatureInfo.name`
 
-
+### **Apps** (`composeApp/commonMain`)
+1. connect your feature module 
+   1. to the app's gradle via `build.gradle.kts`
+   2. to the app's Koin module via `Module.kt`
+2. `/featureRegistry/`
+   1. create `/yourNewFeature/`
+   2. create needed usecases
+   3. `/ui/`
+      1. create `ViewState`, `ViewModel` and 
+      2. TODO
