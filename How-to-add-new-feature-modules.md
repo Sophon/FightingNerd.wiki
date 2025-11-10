@@ -6,7 +6,7 @@ graph TB
     discordBot[Discord Bot]
     
     subgraph "Wrapper interface"
-        registeredFeature[RegisteredFeature<br/>+ commands<br/>+ serviceInfo]
+        registeredFeature[RegisteredFeature<br/>+ commands<br/>+ featureInfo]
     end
     
     subgraph "Features"
