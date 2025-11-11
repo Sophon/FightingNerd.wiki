@@ -66,9 +66,15 @@ graph TB
 1. connect your feature module 
    1. to the app's gradle via `build.gradle.kts`
    2. to the app's Koin module via `Module.kt`
+      - if your feature uses any DI databases, you will need to add and use qualifiers
 2. `/featureRegistry/`
    1. create `/yourNewFeature/`
    2. create needed usecases
    3. `/ui/`
-      1. create `ViewState`, `ViewModel` and 
-      2. TODO
+      1. create `ViewState`, `ViewModel` and `View` for the Home screen
+         - for the `View`, you can use `FeatureInfoHeader` and `CharacterOverview` composable components
+   4. create `YourNewFeatureComposeRegisteredFeature` and implement `ComposeRegisteredFeature` interface
+      - if you want to navigate to `Destination.MoveList`, you must provide the qualifier you added in Apps-1.2.
+3. `composeResources`
+   1. register your feature
+      - your name **must** match `FeatureInfo.name`
