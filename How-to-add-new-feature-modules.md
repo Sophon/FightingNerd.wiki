@@ -47,10 +47,10 @@ graph TB
    2. in `build.gradle.kts` I **recommend** adding the `core` module dependency - `implementation(project(":core"))`
    3. create a `Koin` module and add your classes
 
-### **Bot**
-1. `bot/discord`
-   1. connect your feature module to the bot's gradle via `build.gradle.kts`
-   2. connect your feature module's Koin module to the bot's Koin module via `dcBotModule.kt`
+### **Bot** (`bot/discord`)
+1. connect your feature module
+   1. to the bot's gradle via `build.gradle.kts`
+   2. to the bot's Koin module via `dcBotModule.kt`
       - if your feature uses any DI databases, you will need to add and use qualifiers
 2. `/featureRegistry`
    1. add your command via `CommandRegistry.kt`
