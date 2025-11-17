@@ -1,7 +1,7 @@
 [Home](Home)
 * [End clients](End-clients)
    * [Testing the Discord bot](Testing-the-Discord-bot)
-   * [TODO: Hosting the Discord bot](Hosting-the-Discord-bot)
+   * [Hosting the Discord bot](Hosting-the-Discord-bot)
 * [Project architecture](Project-architecture)
    * [How to add new commands](How-to-add-new-commands)
    * [How to add new feature modules](How-to-add-new-feature-modules)
@@ -13,3 +13,4 @@
       * [Fighting game glossary](Fighting-game-glossary)
       * [Tekken 8: Wavu Wiki](Wavu-Wiki-features)
 * [Tech stack](Tech-stack)
+* [Release](Release)
