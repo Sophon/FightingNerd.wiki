@@ -60,7 +60,40 @@ flyctl machines list
 flyctl machines destroy <machine-id>
 ```
 
-5. verify
+5. create the configuration
+```bash
+# SSH into the machine
+flyctl ssh console
+
+# Create config.json at the mounted volume location
+cat > /app/res/config.json << 'EOF'
+{
+  "featureList": [
+    {
+      "name": "Infil Glossary",
+      "isEnabled": true,
+      "supportedGames": []
+    },
+    {
+      "name": "Wavu Wiki",
+      "isEnabled": true,
+      "supportedGames": [
+        "Tekken_8"
+      ]
+    },
+    {
+      "name": "SuperCombo Wiki",
+      "isEnabled": true,
+      "supportedGames": [
+        "Street_Fighter_6"
+      ]
+    }
+  ]
+}
+EOF
+```
+
+6. verify
 ```bash
 # Check app status
 flyctl status
@@ -75,7 +108,9 @@ flyctl logs -f
 flyctl machines list
 ```
 
-6. useful commands
+___
+
+### Useful commands
 ```bash
 # Restart the app
 flyctl apps restart fightingnerd
