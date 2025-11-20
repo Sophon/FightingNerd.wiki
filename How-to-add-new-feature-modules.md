@@ -41,6 +41,8 @@ graph TB
     style apiYour fill:#6B7280,stroke:#4B5563,color:#fff,stroke-dasharray: 5 5
 ```
 
+### [Sample MR](https://github.com/Sophon/FightingNerd/pull/89/commits)
+
 ### Feature module (`feat/`)
    1. create `feature/yourNewFeature`
    1. create the new module and its corresponding functionalities
