@@ -43,6 +43,9 @@ graph TB
 
 ### [Sample MR](https://github.com/Sophon/FightingNerd/pull/89/commits)
 
+### Core module (`core/`)
+   1. `Game` - add the game if relevant
+
 ### Feature module (`feat/`)
    1. create `feature/yourNewFeature`
    1. create the new module and its corresponding functionalities
