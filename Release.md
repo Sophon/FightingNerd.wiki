@@ -9,10 +9,14 @@ git pull origin dev
 git checkout release_bot
 ```
 3. replace everything with dev's version - no merge conflicts possible
-```bash
-git rm -rf .
-git checkout dev -- .
-```
+   - remove everything
+    ```bash
+    git rm -rf .
+    ```
+   - add everything from dev
+   ```bash
+   git checkout dev -- .
+   ```
 4. commit the new release
 ```bash
 git add .
