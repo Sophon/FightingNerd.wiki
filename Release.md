@@ -18,10 +18,14 @@ git checkout release_bot
    git checkout dev -- .
    ```
 4. commit the new release
-```bash
-git add .
-git commit -m "${VERSION}"
-```
+   - stage
+    ```bash
+   git add .
+    ```
+   - commit
+    ```bash
+   git commit -m "${VERSION}"
+    ```
 5. push and trigger deployment
 ```bash
 git push origin release_bot
