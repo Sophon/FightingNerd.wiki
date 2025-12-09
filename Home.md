@@ -3,7 +3,7 @@
 # How to contribute
 ### 1. Check out the [architecture](https://github.com/Sophon/Cornerman/wiki/Adding-new-features) and follow it
 ### 2. Follow these `git` conventions
-- every branch follows this format: `typeusernametask`
+- every branch follows this format: `type`/`username`/`task`
    - `type` can be one of the following:
       - `feat` - a new feature
       - `fix` - a bug fix
