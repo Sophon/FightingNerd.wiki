@@ -1,35 +1,15 @@
 ### Creating a new `bot` release
+The release of the bot is done by this script: `./botRelease.sh v{VERSION}`
 
-1. starting from up-to-date `dev` 
-```bash
-git pull origin dev
-```
-2. switch to the release branch
-```bash
-git checkout release_bot
-```
-3. replace everything with dev's version - no merge conflicts possible
-   - remove everything
-    ```bash
-    git rm -rf .
-    ```
-   - add everything from dev
-   ```bash
-   git checkout dev -- .
-   ```
-4. commit the new release
-   - stage
-    ```bash
-   git add .
-    ```
-   - commit
-    ```bash
-   git commit -m "${VERSION}"
-    ```
-5. push and trigger deployment
-```bash
-git push origin release_bot
-```
+- the version should match the formatting in `CHANGELOG.md`
+   - ie `v3.0.1`
+   - without correct formatting, the changelog will be empty
+- `release_bot` branch is protected, so only project admins can push there
+- pushing to `release_bot` branch triggers the workflow that
+   1. generates the Docker image
+   2. publishes the Docker image to GitHub
+   3. publishes the Docker image to fly.io
+
 
 ```mermaid
 graph TD
