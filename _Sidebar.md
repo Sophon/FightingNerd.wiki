@@ -1,5 +1,6 @@
 [Home](Home)
 * [Discord Usage](Discord-usage)
+   * [Tekken commands](Tekken-commands)
 * [End clients](End-clients)
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [Hosting the Discord bot](Hosting-the-Discord-bot)
