@@ -1,4 +1,5 @@
 [Home](Home)
+* [DiscordUsage](Discord-usage)
 * [End clients](End-clients)
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [Hosting the Discord bot](Hosting-the-Discord-bot)
