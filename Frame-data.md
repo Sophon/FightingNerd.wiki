@@ -4,9 +4,8 @@ This command is the **default** one. In other words, if no supported command is 
 
 No `fd` and explicit `fd` are identical:
 
-<img width="586" height="614" alt="CleanShot 2026-01-23 at 10 50 12" src="https://github.com/user-attachments/assets/6c615d96-7c80-47cd-92d0-6e19c8dfdcb6" />
-
-<img width="587" height="608" alt="CleanShot 2026-01-23 at 10 50 54" src="https://github.com/user-attachments/assets/5bdf37a8-d7c7-4324-8ca9-62643e910f72" />
+<img width="391" height="409" alt="CleanShot 2026-01-23 at 10 50 12" src="https://github.com/user-attachments/assets/6c615d96-7c80-47cd-92d0-6e19c8dfdcb6" />
+<img width="391" height="409" alt="CleanShot 2026-01-23 at 10 50 54" src="https://github.com/user-attachments/assets/5bdf37a8-d7c7-4324-8ca9-62643e910f72" />
 
 
 Frame data consists of two queries:
@@ -17,22 +16,18 @@ Frame data consists of two queries:
 ### Character name
 - must have <u>**no spaces**</u>
 - if the character name has multiple words, use the game specific `alias` command
-<img width="408" height="801" alt="CleanShot 2026-01-23 at 10 52 45" src="https://github.com/user-attachments/assets/48ea850a-ab79-49ef-88c9-942d39710c3f" />
+<img width="591" height="771" alt="CleanShot 2026-01-23 at 11 12 15" src="https://github.com/user-attachments/assets/e79cf970-47bd-4f3d-9bef-604794814d35" />
 
-- sometimes, multiple characters from different games share **the same name**:
+- if a character from a different game has **the same name**, use the game-specific `fd`:
    - output error displays which game the character match was in:
    
 <img width="450" height="412" alt="CleanShot 2026-01-23 at 11 00 54" src="https://github.com/user-attachments/assets/c3e465ca-8494-478e-947d-712d20601460" />
+<img width="496" height="667" alt="CleanShot 2026-01-23 at 11 06 09" src="https://github.com/user-attachments/assets/6c35a91b-3d34-4c3b-935c-03bd7a7d044f" />
 
-   - or the match is the correct character in the wrong game:
+- if the character is correct but in the wrong game, use the game-specific `fd`
 
 <img width="368" height="611" alt="CleanShot 2026-01-23 at 11 04 37" src="https://github.com/user-attachments/assets/1a131130-0d3f-4494-a98b-c86c265d0b80" />
-
-
-- for both cases, we can use the game-specific `fd` variant:
-
 <img width="414" height="304" alt="CleanShot 2026-01-23 at 11 05 05" src="https://github.com/user-attachments/assets/53fec7d2-0289-4508-b338-76d72db2d354" />
-<img width="496" height="667" alt="CleanShot 2026-01-23 at 11 06 09" src="https://github.com/user-attachments/assets/6c35a91b-3d34-4c3b-935c-03bd7a7d044f" />
 
 ### Move
 - must have <u>**no spaces**</u>
