@@ -19,6 +19,21 @@ Frame data consists of two queries:
 - if the character name has multiple words, use the game specific `alias` command
 <img width="408" height="801" alt="CleanShot 2026-01-23 at 10 52 45" src="https://github.com/user-attachments/assets/48ea850a-ab79-49ef-88c9-942d39710c3f" />
 
+- sometimes, multiple characters from different games share **the same name**:
+   - output error displays which game the character match was in:
+   
+<img width="450" height="412" alt="CleanShot 2026-01-23 at 11 00 54" src="https://github.com/user-attachments/assets/c3e465ca-8494-478e-947d-712d20601460" />
+
+   - or the match is the correct character in the wrong game:
+
+<img width="368" height="611" alt="CleanShot 2026-01-23 at 11 04 37" src="https://github.com/user-attachments/assets/1a131130-0d3f-4494-a98b-c86c265d0b80" />
+
+
+- for both cases, we can use the game-specific `fd` variant:
+
+<img width="414" height="304" alt="CleanShot 2026-01-23 at 11 05 05" src="https://github.com/user-attachments/assets/53fec7d2-0289-4508-b338-76d72db2d354" />
+<img width="496" height="667" alt="CleanShot 2026-01-23 at 11 06 09" src="https://github.com/user-attachments/assets/6c35a91b-3d34-4c3b-935c-03bd7a7d044f" />
+
 ### Move
 - must have <u>**no spaces**</u>
 - various games have various input conventions
