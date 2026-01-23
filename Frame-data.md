@@ -33,9 +33,10 @@ Frame data consists of two queries:
 - must have <u>**no spaces**</u>
 - various games have various input conventions
    - some common conventions are: numpad, SNK, Tekken etc
-<img width="528" height="598" alt="CleanShot 2026-01-23 at 10 56 08" src="https://github.com/user-attachments/assets/b422e570-3f9e-46d0-814b-c8dda22a532f" />
-<img width="400" height="612" alt="CleanShot 2026-01-23 at 10 57 51" src="https://github.com/user-attachments/assets/11c46ba8-91b7-4b25-aa6c-be51cb8305c9" />
+<img width="422" height="478" alt="CleanShot 2026-01-23 at 10 56 08" src="https://github.com/user-attachments/assets/b422e570-3f9e-46d0-814b-c8dda22a532f" />
 <img width="374" height="414" alt="CleanShot 2026-01-23 at 10 56 49" src="https://github.com/user-attachments/assets/35b0dd36-bb40-4146-abb6-f0435f845d7d" />
+<img width="400" height="612" alt="CleanShot 2026-01-23 at 10 57 51" src="https://github.com/user-attachments/assets/11c46ba8-91b7-4b25-aa6c-be51cb8305c9" />
+
 
 - it's also possible to use the move's name; but the name must match exactly
 <img width="509" height="645" alt="CleanShot 2026-01-23 at 10 58 43" src="https://github.com/user-attachments/assets/e6d63a89-0712-4a2d-b04c-55526c0b4f6f" />
