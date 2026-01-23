@@ -19,3 +19,8 @@ The bot supports two methods of input:
 <img width="329" height="286" alt="CleanShot 2026-01-23 at 10 45 50" src="https://github.com/user-attachments/assets/f6462b18-cc78-4a64-b5eb-24af698f8920" />
 
 
+### Available commands
+
+COMMAND: `commands`
+
+<img width="569" height="783" alt="CleanShot 2026-01-23 at 11 08 17" src="https://github.com/user-attachments/assets/01bf1e21-b6c1-4601-9efe-975d500f05e5" />
