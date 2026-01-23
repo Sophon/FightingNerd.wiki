@@ -3,6 +3,7 @@
    * [Frame data](Frame-data)
    * [Character data](Character-data)
    * [Tekken commands](Tekken-commands)
+   * [Invincible](Invincible)
 * [End clients](End-clients)
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [Hosting the Discord bot](Hosting-the-Discord-bot)
