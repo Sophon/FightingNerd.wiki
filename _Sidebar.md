@@ -5,6 +5,7 @@
    * [Tekken commands](Tekken-commands)
    * [Invincible](Invincible)
 * [End clients](End-clients)
+   * [Adding the bot to a Discord server](Adding-the-bot-to-a-Discord-server)
    * [Testing the Discord bot](Testing-the-Discord-bot)
    * [Hosting the Discord bot](Hosting-the-Discord-bot)
 * [Project architecture](Project-architecture)
