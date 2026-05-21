@@ -4,6 +4,8 @@
 - Wavu - a Wiki for Tekken 8 and older
 - SuperCombo - a Wiki for Street Fighter and Mortal Kombat
 - Dustloop - a Wiki for airdashers
+- Mizuumi - poverty games
+- EWGF - Tekken ELO and stats
 
 # List of end clients:
 - [mobile](https://github.com/Sophon/Cornerman/wiki/Mobile-client-features)
@@ -13,13 +15,12 @@
 
 ## Planned feature module improvements:
 - `botDiscord`
-   - `feedback` command
-   - embed buttons
+   - autocomplete for slash commands
    - customizable `config.json`
       - `scheduledUpdateInterval` - currently hard-coded to 1 hour
 
 ## Planned feature modules:
-- EWGF - Tekken ELO
+- CFN - Street Fighter ELO and stats
 
 ## Planned end clients:
 - Twitch bot
